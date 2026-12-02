@@ -1,0 +1,166 @@
+
+@import "tailwindcss";
+
+:root {
+  /* Brand */
+  --primary: #168BD2;
+  --primary-hover: #1179B8;
+  --primary-light: #E5F4FD;
+  --primary-soft: #F0F8FE;
+
+  /* Background */
+  --background: #F3F8FC;
+  --surface: #FFFFFF;
+  --surface-hover: #F7FAFC;
+
+  /* Text */
+  --foreground: #263B4A;
+  --text-secondary: #607D91;
+  --text-muted: #90A4B4;
+
+  /* Border */
+  --border: #E2EBF2;
+  --border-strong: #CFDFEA;
+
+  /* Status */
+  --success: #2E9D72;
+  --success-bg: #E9F7F0;
+
+  --warning: #E5A23B;
+  --warning-bg: #FFF6E6;
+
+  --danger: #E05C5C;
+  --danger-bg: #FFF0F0;
+
+  --info: #389DD5;
+  --info-bg: #EAF6FD;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(36, 83, 112, 0.04);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sarabun);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sarabun), sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+
+/* ==============================
+   BUTTON SYSTEM
+================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+/* Sizes */
+.btn-sm {
+  height: 34px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.btn-md {
+  height: 40px;
+  padding: 0 16px;
+  font-size: 16px;
+}
+
+.btn-lg {
+  height: 46px;
+  padding: 0 20px;
+  font-size: 17px;
+}
+
+/* Variants */
+.btn-primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-secondary {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.btn-secondary:hover {
+  background: #D4ECFA;
+}
+
+.btn-outline {
+  background: #ffffff;
+  color: var(--foreground);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--surface-hover);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.btn-ghost:hover {
+  background: var(--surface-hover);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background: #CA4C4C;
+}
+
+/* Disabled */
+.btn:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
